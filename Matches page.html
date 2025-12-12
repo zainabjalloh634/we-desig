@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matches</title>
+  <style>
+    :root {
+      --win: #34d399;
+      --loss: #f87171;
+      --draw: #fbbf24;
+      --upcoming: #60a5fa;
+      --card: #ffffff;
+      --bg: #f4f6fa;
+      --text: #111827;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 2rem 1rem;
+      line-height: 1.5;
+    }
+    h1 { text-align: center; margin-bottom: 2rem; }
+    section { max-width: 800px; margin: 0 auto 3rem auto; }
+    h2 { margin-bottom: 1rem; font-size: 1.25rem; }
+    .match {
+      background: var(--card);
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,.08);
+      padding: 1rem 1.25rem;
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .teams { font-weight: 600; font-size: 1.05rem; }
+    .meta { font-size: .85rem; color: #555; }
+    .badge {
+      padding: .25rem .6rem;
+      border-radius: 20px;
+      font-size: .75rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .win  { background: var(--win); }
+    .loss { background: var(--loss); }
+    .draw { background: var(--draw); }
+    .upcoming { background: var(--upcoming); }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Fixtures & Results</h1>
+<nav>
+      <a href="index.html">Home</a>
+      <a href="Contact page.html">Contact</a>
+      <a href="Matches page.html">Matches</a>
+      <a href="Players page.html">Players</a>
+      <a href="index.html">About</a>
+    </nav>
+</header>
+  <!-- Upcoming -->
+  <section>
+    <h2>Upcoming</h2>
+
+    <div class="match">
+      <div>
+        <div class="teams">Titans vs Dragons</div>
+        <div class="meta">Sat, 15 Jun 2025 – 18:00 – Arena Stadium</div>
+      </div>
+      <span class="badge upcoming">LIVE SOON</span>
+    </div>
+
+    <div class="match">
+      <div>
+        <div class="teams">Phoenix @ Hawks</div>
+        <div class="meta">Wed, 19 Jun 2025 – 20:30 – United Arena</div>
+      </div>
+      <span class="badge upcoming">LIVE SOON</span>
+    </div>
+  </section>
+
+  <!-- Results -->
+  <section>
+    <h2>Results</h2>
+
+    <div class="match">
+      <div>
+        <div class="teams">Titans 3 – 1 Wolves</div>
+        <div class="meta">Sun, 09 Jun 2025 – 16:00</div>
+      </div>
+      <span class="badge win">W</span>
+    </div>
+
+    <div class="match">
+      <div>
+        <div class="teams">Sharks 2 – 2 Titans</div>
+        <div class="meta">Thu, 30 May 2025 – 19:00</div>
+      </div>
+      <span class="badge draw">D</span>
+    </div>
+
+    <div class="match">
+      <div>
+        <div class="teams">Titans 0 – 1 Eagles</div>
+        <div class="meta">Sat, 25 May 2025 – 15:00</div>
+      </div>
+      <span class="badge loss">L</span>
+    </div>
+  </section>
+
+</body>
+</html>

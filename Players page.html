@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Players</title>
+  <style>
+    :root {
+      --primary: #0057ff;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #222;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 2rem 1rem;
+    }
+    h1 { text-align: center; margin-bottom: 2rem; }
+    .players {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: 0 2px 6px rgba(0,0,0,.08);
+      padding: 1.5rem;
+      text-align: center;
+      transition: transform .2s;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1rem;
+    }
+    .card h3 { margin-bottom: .25rem; }
+    .card p { font-size: .9rem; color: #555; }
+    .number {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      width: 32px;
+      height: 32px;
+      line-height: 32px;
+      border-radius: 50%;
+      margin-bottom: .75rem;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Meet the Squad</h1>
+<nav>
+      <a href="index.html">Home</a>
+      <a href="Players page.html">Players</a>
+      <a href="Matches page.html">Matches</a>
+      <a href="Contact page.html">Contact</a>
+      <a href="About.html">About</a>
+    </nav>
+    </header>
+  <section class="players">
+    <!-- Player 1 -->
+    <article class="card">
+      <span class="number">10</span>
+      <img src="img/player1.jpg" alt="David Gay" />
+      <h3>Keedy Kai</h3>
+      <p>Forward | 20 yrs | 211 caps</p>
+    </article>
+
+    <!-- Player 2 -->
+    <article class="card">
+      <span class="number">7</span>
+      <img src="img/player2.jfif" alt="Lionel Dali" />
+      <h3>Lionel Dali</h3>
+      <p>Midfielder | 29 yrs | 154 caps</p>
+    </article>
+
+    <!-- Player 3 -->
+    <article class="card">
+      <span class="number">1</span>
+      <img src="img/player3.jfif" alt="Anna Becker" />
+      <h3>Anna Becker</h3>
+      <p>Goalkeeper | 26 yrs | 98 caps</p>
+    </article>
+
+    <!-- Player 4 -->
+    <article class="card">
+      <span class="number">4</span>
+      <img src="img/player4.jpg" alt="Marco Silva" />
+      <h3>Marco Silva</h3>
+      <p>Defender | 31 yrs | 176 caps</p>
+    </article>
+  </section>
+
+</body>
+</html>

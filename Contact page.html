@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <style>
+    :root {
+      --accent: #0057ff;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    h1 { text-align: center; margin-bottom: 2rem; }
+    .wrapper {
+      max-width: 700px;
+      margin: 0 auto;
+      display: grid;
+      gap: 2rem;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,.08);
+      padding: 2rem;
+    }
+    label {
+      display: block;
+      margin-bottom: .25rem;
+      font-weight: 600;
+    }
+    input, textarea, button {
+      width: 100%;
+      padding: .75rem 1rem;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    button {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-weight: 700;
+    }
+    button:hover { opacity: .9; }
+    .info p {
+      margin-bottom: .5rem;
+    }
+    .info a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .socials {
+      margin-top: 1rem;
+      display: flex;
+      gap: 1rem;
+    }
+    .socials a {
+      display: inline-block;
+      width: 36px;
+      height: 36px;
+      line-height: 36px;
+      text-align: center;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Contact Us</h1>
+<nav>
+      <a href="About.html">About</a>
+      <a href="Contact page.html">Contact </a>
+      <a href="Matches page.html">Matches</a>
+      <a href="Players page.html">players</a>
+      <a href="index.html">About</a>
+    </nav>
+    </header>
+  <div class="wrapper">
+    <!-- Contact Form -->
+    <div class="card">
+      <form action="https://httpbin.org/post" method="POST" target="_blank">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Info / Socials -->
+    <div class="card info">
+      <h2>Other ways to reach us</h2>
+      <p><strong>Email:</strong> <a href="mailto:hello@example.com">hello@example.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+      <p><strong>Address:</strong> 123 Champion Ave, Sport City, SC 12345</p>
+
+      <div class="socials">
+        <a href="https://twitter.com" title="Twitter">𝕏</a>
+        <a href="https://facebook.com" title="Facebook">f</a>
+        <a href="https://instagram.com" title="Instagram">📷</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

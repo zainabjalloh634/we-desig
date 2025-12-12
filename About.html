@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  <style>
+    :root {
+      --primary: #0057ff;
+      --bg: #f4f6fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1rem;
+    }
+    h1, h2 { line-height: 1.2; }
+    h1 { font-size: 2.25rem; margin-bottom: 1rem; }
+    h2 { font-size: 1.5rem; margin-bottom: .5rem; }
+    p { margin-bottom: 1rem; color: var(--muted); }
+    .hero {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .values {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,.08);
+      padding: 2rem;
+      text-align: center;
+    }
+    .card span {
+      display: inline-block;
+      width: 48px;
+      height: 48px;
+      line-height: 48px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 50%;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+<header>
+    <nav>
+      <a href="About.html">About</a>
+      <a href="Contact page.html">Contact </a>
+      <a href="Matches page.html">Matches</a>
+      <a href="Players page.html">players</a>
+      <a href="index.html">About</a>
+    </nav>
+    </header>
+    </header>
+  <div class="container">
+    <!-- Hero -->
+    <div class="hero">
+      <h1>We live for the game.</h1>
+      <p>Founded in 2010, our club brings together players and fans who share one passion: football. From grassroots to league champions, we believe in talent, teamwork, and tenacity.</p>
+    </div>
+
+    <!-- Mission -->
+    <div class="card" style="margin-bottom:3rem;">
+      <h2>Our Mission</h2>
+      <p>To inspire the next generation of athletes by providing world-class training, facilities, and community programs that make football accessible to everyone.</p>
+    </div>
+
+    <!-- Values -->
+    <h2 style="text-align:center; margin-bottom:1.5rem;">Core Values</h2>
+    <div class="values">
+      <div class="card">
+        <span>⚽</span>
+        <h3>Passion</h3>
+        <p>Every touch, every tackle, every training session is fueled by love for the sport.</p>
+      </div>
+      <div class="card">
+        <span>🤝</span>
+        <h3>Unity</h3>
+        <p>We win as a team, lose as a team, and grow as a team—on and off the pitch.</p>
+      </div>
+      <div class="card">
+        <span>🚀</span>
+        <h3>Excellence</h3>
+        <p>Continuous improvement is our standard; we chase progress, not perfection.</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
